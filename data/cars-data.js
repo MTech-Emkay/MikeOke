@@ -29,7 +29,7 @@ export const cars = [
       spareTyre: "Present",
     },
     features: [],
-    keywords: ["honda", "pilot", "2012", "nigeria used", "burgundy"],
+    keywords: ["honda pilot", "2012", "nigeria used", "burgundy"],
   },
   {
     id: "mkm-2026-0002",
@@ -65,14 +65,7 @@ export const cars = [
       spareTyre: "Present",
     },
     features: ["limited"],
-    keywords: [
-      "toyota",
-      "highlander",
-      "2012",
-      "foreign used",
-      "limited",
-      "blue",
-    ],
+    keywords: ["toyota highlander", "2012", "foreign used", "limited", "blue"],
   },
   {
     id: "mkm-2026-0003",
@@ -106,7 +99,7 @@ export const cars = [
       spareTyre: "Present",
     },
     features: [],
-    keywords: ["nissan", "pathfinder", "2011", "foreign used", "silver"],
+    keywords: ["nissan pathfinder", "2011", "foreign used", "silver"],
   },
   {
     id: "mkm-2026-0004",
@@ -140,7 +133,7 @@ export const cars = [
       spareTyre: "Present",
     },
     features: ["Limited"],
-    keywords: ["toyota", "sienna", "2005", "foreign used", "limited"],
+    keywords: ["toyota sienna", "2005", "foreign used", "limited"],
   },
   {
     id: "mkm-2026-0005",
@@ -172,6 +165,6 @@ export const cars = [
       spareTyre: "Present",
     },
     features: [],
-    keywords: ["scion", "xb", "2009", "foreign used"],
+    keywords: ["scion xb", "2009", "foreign used"],
   },
 ];

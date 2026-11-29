@@ -75,8 +75,8 @@
   display: none;
 }
 
-.main-image-gallery img {
-  /* display: block; */
+.main-image-gallery li {
+  display: block;
 
   flex: 0 0 100%;
   width: 100%;
@@ -86,6 +86,33 @@
   scroll-snap-stop: always;
 
   object-fit: contain;
+}
+
+.main-image-gallery {
+  scroll-marker-group: after;
+}
+
+.main-image-gallery::scroll-marker-group {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  padding-block: 15px 100px;
+  overflow-x: scroll;
+  overflow-y: hidden;
+}
+
+.main-image-gallery li::scroll-marker {
+  content: attr(data-label);
+  width: 120px;
+  height: 100px;
+  flex-shrink: 0;
+  background-image: var(--thumb);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-indent: -9999px;
+  border-radius: 10px;
+  cursor: pointer;
 }
 
 .main-image-gallery::scroll-button(*) {
@@ -100,6 +127,14 @@
   color: white;
   font-size: 15px;
   margin-inline: 0.2em;
+}
+
+.main-image-gallery li::scroll-marker:target-current {
+  border: var(--primary-color) 3px solid;
+}
+
+.main-image-gallery li::scroll-marker:hover {
+  border: var(--primary-color) 3px solid;
 }
 
 .main-image-gallery::scroll-button(left) {
@@ -118,24 +153,8 @@
   /* translate: -50%; */
 }
 
-.image-thumbnail {
-  display: flex;
-  gap: 1em;
-  overflow-x: auto;
-}
-
-.image-thumbnail img {
-  cursor: pointer;
-  transition: 0.2s;
-  width: 25%;
-}
-
-.image-thumbnail img:hover {
-  border: var(--primary-color) 3px solid;
-}
-
-.border {
-  border: var(--primary-color) 3px solid;
+.main-image-gallery::scroll-button(*):disabled {
+  background-color: #172b4db7;
 }
 
 /* Vehicles details section */

@@ -16,12 +16,6 @@
   box-sizing: border-box;
 }
 
-a:active,
-h3:active,
-button:active {
-  background: none;
-}
-
 body {
   min-height: 100vh;
   font-family: "inter", sans-serif;
@@ -126,7 +120,7 @@ p {
   position: fixed;
   bottom: 10px;
   right: 10px;
-  z-index: 20;
+  z-index: 10;
 }
 
 .show-back-to-top {

@@ -107,6 +107,15 @@
   border: 1px solid var(--second-color);
   padding: 0.3em 0.6em;
   border-radius: 20px;
+  transition: 0.2s;
+}
+
+.filter-div button:hover {
+  background-color: var(--third-color);
+}
+
+.show-background {
+  background-color: var(--third-color);
 }
 
 /* Search form */
@@ -122,6 +131,12 @@
 
 .car-search p {
   padding-block-end: 1em;
+}
+
+.show-search-error {
+  padding-block: 0.5em 0;
+  display: block;
+  font-weight: bold;
 }
 
 .search-input {

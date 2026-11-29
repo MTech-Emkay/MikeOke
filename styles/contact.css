@@ -98,12 +98,16 @@
 }
 
 .contact-info a,
-.contact-info p {
+.contact-info .address {
   display: flex;
   flex-direction: column;
   gap: 1em;
   align-items: start;
   font-weight: 600;
+}
+
+.contact-text {
+  padding-block-end: 1em;
 }
 
 .contact-info span,

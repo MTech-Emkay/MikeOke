@@ -1,9 +1,10 @@
 import { cars } from "../data/cars-data.js";
 
-let carsHtml = "";
+function displayCars(carsToDisplay) {
+  let carsHtml = "";
 
-cars.forEach((car) => {
-  carsHtml += `
+  carsToDisplay.forEach((car) => {
+    carsHtml += `
     <div data-aos="fade-up" class="car-div">
         <a href="car-details.html?id=${car.id}">
             <img
@@ -28,6 +29,82 @@ cars.forEach((car) => {
         </div>
     </div>
     `;
+  });
+
+  document.querySelector(".car-cards").innerHTML = carsHtml;
+}
+
+displayCars(cars);
+
+document.querySelector(".search-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const searchInput = document
+    .querySelector(".search-input")
+    .value.trim()
+    .toLowerCase();
+
+  if (searchInput === "") {
+    document.querySelector(".search-error").classList.add("show-search-error");
+
+    removeBackground();
+
+    setTimeout(() => {
+      document
+        .querySelector(".search-error")
+        .classList.remove("show-search-error");
+
+      addBackground(allCars);
+    }, 3000);
+  }
+
+  const filteredCars = cars.filter((car) =>
+    car.keywords.some((keyword) => keyword.toLowerCase().includes(searchInput)),
+  );
+
+  displayCars(filteredCars);
+
+  if (filteredCars.length === 0) {
+    document.querySelector(".car-cards").innerHTML = "No result found";
+  }
 });
 
-document.querySelector(".car-cards").innerHTML = carsHtml;
+const allCars = document.querySelector(".all-cars-btn");
+
+const nigeriaCar = document.querySelector(".nigerian-cars-btn");
+
+const foreignCar = document.querySelector(".foreign-cars-btn");
+
+allCars.addEventListener("click", () => {
+  displayCars(cars);
+
+  addBackground(allCars);
+});
+
+nigeriaCar.addEventListener("click", () => {
+  const nigeriaCars = cars.filter((car) => car.condition === "Nigeria-used");
+
+  displayCars(nigeriaCars);
+
+  addBackground(nigeriaCar);
+});
+
+foreignCar.addEventListener("click", () => {
+  const foreignCars = cars.filter((car) => car.condition === "Foreign-used");
+
+  displayCars(foreignCars);
+
+  addBackground(foreignCar);
+});
+
+function removeBackground() {
+  document.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.classList.remove("show-background");
+  });
+}
+
+function addBackground(selected) {
+  removeBackground();
+
+  selected.classList.add("show-background");
+}

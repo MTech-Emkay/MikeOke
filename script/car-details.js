@@ -48,7 +48,7 @@ function displayVehicle() {
 
   displayGallery();
   displayInformation();
-  displayContactLinks();
+  // displayContactLinks();
   displaySimilarCars();
 }
 
@@ -60,25 +60,18 @@ function displayGallery() {
   const images = Object.values(car.image);
 
   let imageHtml = "";
-  let thumbnailHtml = "";
 
   // Display the first image
 
   images.forEach((img) => {
     imageHtml += `
-    <img src="${img}" alt="${car.name}" />
+      <li style="--thumb: url('/${img}')">
+        <img src="${img}" alt="${car.name}" />
+      </li>
   `;
   });
 
   mainGallery.innerHTML = imageHtml;
-
-  images.forEach((imgThumbnail, index) => {
-    thumbnailHtml += `
-    <img class="thumbnail-button ${index === 0 ? "border" : ""}" src="${imgThumbnail}" alt="${car.name}" />
-  `;
-  });
-
-  thumbnail.innerHTML = thumbnailHtml;
 }
 
 function displayInformation() {
@@ -109,4 +102,49 @@ function displayInformation() {
     `;
 
   document.querySelector(".information").innerHTML = informationHtml;
+}
+
+function displaySimilarCars() {
+  const carCards = document.querySelector(".car-cards");
+
+  const similarCars = cars
+    .filter(
+      (vehicle) =>
+        vehicle.id !== car.id &&
+        (vehicle.brand === car.brand || vehicle.condition === car.condition),
+    )
+    .slice(0, 3);
+
+  similarSection.hidden = similarCars.length === 0;
+
+  let similarCarsHtml = "";
+
+  similarCars.forEach((vehicle) => {
+    similarCarsHtml += `
+      <div class="car-div">
+        <a href="car-details.html?id=${vehicle.id}">
+          <img
+            src="${vehicle.image.image1}"
+            alt="${vehicle.name}"
+            loading="lazy"
+          />
+        </a>
+
+        <div class="car-details">
+          <h3>${vehicle.name}</h3>
+          <p><span>Price:</span> ${vehicle.price}</p>
+          <p><span>Condition:</span> ${vehicle.condition}</p>
+          <p><span>Year:</span> ${vehicle.year}</p>
+        </div>
+
+        <div class="more-link">
+          <a class="primary-link" href="car-details.html?id=${vehicle.id}">
+            See more
+          </a>
+        </div>
+      </div>
+    `;
+  });
+
+  carCards.innerHTML = similarCarsHtml;
 }

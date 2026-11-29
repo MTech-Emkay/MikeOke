@@ -249,17 +249,17 @@
         <!-- Filter container -->
 
         <div class="filter-div">
-          <button class="all-cars-btn">All</button>
+          <button class="all-cars-btn filter-btn show-background">All</button>
 
-          <button class="nigerian-cars-btn">Nigerian Used</button>
+          <button class="nigerian-cars-btn filter-btn">Nigerian Used</button>
 
-          <button class="foreign-cars-btn">Foreign Used</button>
+          <button class="foreign-cars-btn filter-btn">Foreign Used</button>
         </div>
 
         <!-- Search car form -->
 
         <div class="car-search">
-          <p>5 vehicles found</p>
+          <p class="vehicle-found"></p>
 
           <div class="div-form">
             <form class="search-form" role="search" action="">
@@ -285,6 +285,10 @@
               </div>
             </form>
           </div>
+
+          <p class="search-error" aria-hidden="true" hidden>
+            Input your car preference
+          </p>
         </div>
 
         <!-- Cars listing cards -->
