@@ -1,80 +1,30 @@
 {
-  "background_color": "#ffffff",
-  "description": "Buy, sell and import quality cars with MikeOke. Buy, sell and import from a trusted company that provides best car solution to meet your needs and budget.",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "mikeoke-motors.vercel",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "mikeoke-motors.vercel",
+  "name": "MikeOke Motors",
+  "short_name": "MikeOke",
   "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
   "theme_color": "#172b4d",
   "icons": [
     {
-      "src": "https://mikeoke-motors.vercel.app/images/favicon/favicon-32x32.png",
-      "type": "image/png",
-      "sizes": "32x32",
-      "isSquare": true,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 32,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
-    },
-    {
-      "src": "https://mikeoke-motors.vercel.app/images/favicon/favicon-16x16.png",
-      "type": "image/png",
-      "sizes": "16x16",
-      "isSquare": true,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 16,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
-    },
-    {
-      "src": "https://mikeoke-motors.vercel.app/images/favicon/android-chrome-192x192.png",
-      "type": "image/png",
+      "src": "./Images/favicon/android-chrome-192x192.png",
       "sizes": "192x192",
-      "isSquare": true,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 192,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": true
+      "type": "image/png"
     },
     {
-      "src": "https://mikeoke-motors.vercel.app/images/favicon/apple-touch-icon.png",
-      "type": "image/png",
+      "src": "./Images/favicon/apple-touch-icon.png",
       "sizes": "180x180",
-      "isSquare": true,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 180,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
+      "type": "image/png"
     },
     {
-      "src": "https://mikeoke-motors.vercel.app/images/logo-icon.webp",
-      "type": "image/webp",
-      "sizes": "544x548",
-      "isSquare": false,
-      "isPng": false,
-      "isWebp": true,
-      "isJpg": false,
-      "width": 544,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
+      "src": "./Images/favicon/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "./Images/favicon/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
     }
-  ],
-  "id": "MikeOke-motors"
+  ]
 }
