@@ -8,22 +8,22 @@
   "description": "Buy, sell and import quality cars with MikeOke. Buy, sell and import from a trusted company that provides best car solution to meet your needs and budget",
   "icons": [
     {
-      "src": "/Images/favicon/android-chrome-192x192.png",
+      "src": "/images/favicon/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/Images/favicon/apple-touch-icon.png",
+      "src": "/images/favicon/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "/Images/favicon/favicon-32x32.png",
+      "src": "/images/favicon/favicon-32x32.png",
       "sizes": "32x32",
       "type": "image/png"
     },
     {
-      "src": "/Images/favicon/favicon-16x16.png",
+      "src": "/images/favicon/favicon-16x16.png",
       "sizes": "16x16",
       "type": "image/png"
     }
