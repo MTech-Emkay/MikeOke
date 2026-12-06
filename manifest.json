@@ -5,6 +5,7 @@
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#172b4d",
+  "description": "Buy, sell and import quality cars with MikeOke. Buy, sell and import from a trusted company that provides best car solution to meet your needs and budget",
   "icons": [
     {
       "src": "/Images/favicon/android-chrome-192x192.png",
